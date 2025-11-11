@@ -7,11 +7,10 @@
 
 - 🌱 I’m currently learning **MERN Stack**
 
-- 👯 I’m looking to collaborate on **Projects , Internship**
+
 
 - 🤝 I’m looking for help with **my final year project**
 
-- 💬 Ask me about **react , html, css**
 
 - 📫 How to reach me **brahmadhami26@gmail.com**
 
